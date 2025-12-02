@@ -45,10 +45,4 @@ A continuación, se listan las principales tecnologías y herramientas con las q
     <p>
         <img src="https://komarev.com/ghpvc/?username=josemacias354&label=Vistas%20del%20Perfil&color=68a8cf&style=flat" alt="josemacias354" />
     </p>
-    <p>
-        <img src="https://github-readme-stats.vercel.app/api?username=josemacias354&theme=dark&show_icons=true&locale=es&hide_title=true&layout=compact" alt="Estadísticas de GitHub" />
-    </p>
-    <p>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=josemacias354&theme=dark" alt="Racha de Contribuciones" />
-    </p>
 </div>
