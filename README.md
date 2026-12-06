@@ -26,7 +26,7 @@
 
 ### 👨‍💻 Sobre mí
 
-
+```ts
 const developer = {
   nombre: "José Manuel Macías",
   usuario: "josemacias354",
