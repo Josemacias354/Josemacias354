@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Banner superior animado -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:38bdf8&height=200&section=header&text=Jose%20Manuel%20Macías&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Web%20Full-Stack%20%7C%20Frontend%20%26%20Arquitectura%20Moderna&descAlignY=60&descSize=16" width="100%" alt="Banner de perfil" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:38bdf8&height=200&section=header&text=Jose%20Manuel%20Macias&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Web%20Full-Stack%20%7C%20Frontend%20y%20Arquitectura%20Moderna&descAlignY=60&descSize=16" width="100%" alt="Banner de perfil" />
 
   <!-- Subtítulo animado (Typing SVG) -->
   <a href="https://git.io/typing-svg">
@@ -15,7 +15,6 @@
     <a href="https://josemacias354.github.io/" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
     </a>
-    <!-- Cambia el enlace por tu LinkedIn o correo si quieres activarlo -->
     <a href="https://github.com/josemacias354" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
